@@ -50,6 +50,9 @@ rust-embed = "8"
 # GnuPG coexistence
 sysinfo = "0.29"
 
+[patch.crates-io]
+yubikey = { git = "https://github.com/ma27/yubikey.rs", branch = "fixup-ed25519" }
+
 [dev-dependencies]
 flate2 = "1"
 man = "0.3"

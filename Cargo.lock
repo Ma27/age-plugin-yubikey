@@ -995,7 +995,7 @@ dependencies = [
  "httpdate",
  "itoa",
  "pin-project-lite",
- "socket2 0.4.10",
+ "socket2 0.5.7",
  "tokio",
  "tower-service",
  "tracing",
@@ -2789,7 +2789,7 @@ version = "0.1.9"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "cf221c93e13a30d793f7645a0e7762c55d169dbb0a49671918a2319d289b10bb"
 dependencies = [
- "windows-sys 0.48.0",
+ "windows-sys 0.52.0",
 ]
 
 [[package]]
@@ -2996,8 +2996,7 @@ dependencies = [
 [[package]]
 name = "yubikey"
 version = "0.8.0-pre.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "71240be97248417e072ab49076573dbf96e886478453497e02b49968c0273790"
+source = "git+https://github.com/ma27/yubikey.rs?branch=fixup-ed25519#6b1814f0e0a9947096c706ed7f4dc03b93d90313"
 dependencies = [
  "base16ct",
  "chrono",
